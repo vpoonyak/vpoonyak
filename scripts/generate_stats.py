@@ -670,10 +670,6 @@ def main() -> None:
         card = render_views_card(views)
         if card:
             (ASSETS / "views.svg").write_text(card)
-            ensure_readme_embed(
-                "views.svg", "Profile views",
-                "![Vitchakorn Poonyakanok's GitHub vitals](assets/github-stats.svg)",
-            )
     print(f"Wrote cards and history for {LOGIN}: "
           f"{ {k: v for k, v in stats.items() if k not in ('languages', 'daily', 'weekly')} }")
 
